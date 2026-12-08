@@ -7,5 +7,6 @@ group :jekyll_plugins do
   gem "jekyll-feed", "0.18.0"
   gem "jekyll-include-cache", "0.3.2"
   gem "jekyll-readme-index", "0.6.0"
+  gem "jekyll-relative-links", "0.9.2"
   gem "jekyll-sitemap", "1.4.0"
 end

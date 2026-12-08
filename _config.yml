@@ -19,6 +19,15 @@ social:
 
 theme: minimal-mistakes-jekyll
 
+permalink: /posts/:title/
+
+search: true
+search_full_content: true
+
+tag_archive:
+  type: liquid
+  path: /tags/
+
 footer:
   since: "2026"
   links:
@@ -36,6 +45,7 @@ plugins:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-readme-index
+  - jekyll-relative-links
   - jekyll-sitemap
 
 readme_index:
@@ -59,6 +69,13 @@ defaults:
     values:
       layout: single
       author_profile: false
+  - scope:
+      path: ""
+      type: posts
+    values:
+      share: true
+      read_time: true
+      show_date: true
   - scope:
       path: "README.md"
     values:
