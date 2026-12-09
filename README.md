@@ -7,3 +7,4 @@
 ## Հոդվածներ
 
 1. [**OCaml․ Ներածություն**](./_posts/2026-12-08-ocaml-introduction.md)
+2. [**Աշխատանքային միջավայրի տեղադրումն ու կարգավորումը**](./_posts/2026-12-09-ocaml-development-environment.md)

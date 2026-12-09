@@ -23,6 +23,7 @@ permalink: /posts/:title/
 
 search: true
 search_full_content: true
+enable_copy_code_button: true
 
 tag_archive:
   type: liquid
@@ -58,6 +59,9 @@ exclude:
   - LICENSE
   - vendor/
 
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
 sass:
   style: compressed
   quiet_deps: true
@@ -74,6 +78,7 @@ defaults:
       type: posts
     values:
       share: true
+      related: true
       read_time: true
       show_date: true
   - scope:
