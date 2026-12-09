@@ -5,6 +5,8 @@ baseurl: "/ocamleer"
 repository: "vontanne/ocamleer"
 locale: "hy-AM"
 timezone: "Asia/Yerevan"
+logo: "/assets/images/favicon.svg"
+og_image_alt: "OCamleer"
 
 author:
   name: "Hovhannes Hovhannisyan"
@@ -77,6 +79,8 @@ defaults:
     values:
       layout: single
       author_profile: false
+      header:
+        og_image: /assets/images/og-image.png
   - scope:
       path: ""
       type: posts

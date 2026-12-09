@@ -27,10 +27,14 @@ $base0e: #8992a7;
 $base0f: #c4746e;
 $code-background-color: transparent;
 
+$content-max-width: 42rem;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
-$content-max-width: 42rem;
+:root {
+  color-scheme: dark;
+}
 
 .page,
 .archive,
@@ -59,7 +63,7 @@ $content-max-width: 42rem;
 .masthead__inner-wrap,
 .page__footer footer,
 .search-content__inner-wrap {
-  max-width: calc(#{$content-max-width} + 2em);
+  max-width: calc($content-max-width + 2em);
 }
 
 .search-content .archive__item {
@@ -135,6 +139,10 @@ thead {
 
   h2 {
     border-bottom: none;
+  }
+
+  .header-link:focus-visible {
+    opacity: 1;
   }
 }
 
