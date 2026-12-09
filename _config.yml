@@ -18,6 +18,7 @@ social:
     - "https://x.com/vontanne"
 
 theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "dark"
 
 permalink: /posts/:title/
 
@@ -81,7 +82,9 @@ defaults:
       related: true
       read_time: true
       show_date: true
+      classes: publication
   - scope:
       path: "README.md"
     values:
+      classes: home
       excerpt: "Հայերեն հոդվածներ OCaml ծրագրավորման լեզվի և ֆունկցիոնալ ծրագրավորման մասին՝ լեզվի հիմունքներից մինչև բարդ թեմաներ, քայլ առ քայլ և օրինակներով։"

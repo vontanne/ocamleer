@@ -1,0 +1,143 @@
+---
+---
+
+$primary-color: #ec670f;
+
+$sans-serif: "Noto Sans", "Noto Sans Armenian", sans-serif;
+$monospace: "Noto Sans Mono", "Noto Sans Armenian", monospace;
+
+$base00: #1e1e1e;
+$base01: #1d1c19;
+$base02: #282727;
+$base03: #625e5a;
+$base04: #818981;
+$base05: #c5c9c5;
+$base06: #282727;
+$base07: #c8c093;
+$base08: #c4b28a;
+$base09: #a292a3;
+$base0a: #8ea4a2;
+$base0b: #8a9a7b;
+$base0c: #c4746e;
+$base0d: #8ba4b0;
+$base0e: #8992a7;
+$base0f: #c4746e;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+$content-max-width: 42rem;
+
+.page,
+.archive {
+  float: none;
+  width: 100%;
+  max-width: $content-max-width;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+.page__related {
+  float: none;
+  width: 100%;
+  max-width: $content-max-width;
+  margin-inline: auto;
+  border-top-color: $primary-color;
+
+  .grid__item {
+    float: none;
+    width: 100%;
+    margin-inline: 0;
+  }
+}
+
+.masthead__inner-wrap,
+.page__footer footer,
+.search-content__inner-wrap {
+  max-width: calc(#{$content-max-width} + 2em);
+}
+
+.search-content .archive__item {
+  width: 100%;
+}
+
+hr {
+  border-top-color: $primary-color;
+}
+
+.publication .page__content > h1:first-child {
+  display: none;
+}
+
+.publication .page__title a {
+  color: $primary-color;
+}
+
+.archive__item-title a {
+  color: $primary-color;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    color: $text-color;
+  }
+}
+
+.page__content li::marker {
+  color: $primary-color;
+}
+
+.page__content a {
+  color: $text-color;
+  text-decoration-color: rgba($text-color, 0.5);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    color: $primary-color;
+    text-decoration-color: $primary-color;
+  }
+}
+
+.page__content h2 {
+  border-bottom: none;
+}
+
+pre.highlight .clipboard-copy-button {
+  color: $text-color;
+
+  &:hover,
+  &:focus-visible {
+    color: $primary-color;
+  }
+
+  @media (hover: none) {
+    opacity: 0.8;
+  }
+}
+
+.home .page__content {
+  li::marker {
+    color: $text-color;
+  }
+
+  a,
+  a:hover {
+    text-decoration: none;
+  }
+}
+
+.taxonomy__index a:hover,
+.taxonomy__index a:hover .taxonomy__count {
+  color: $primary-color;
+}
+
+.page__meta .page__taxonomy-item {
+  color: $primary-color;
+
+  &:hover {
+    color: $text-color;
+  }
+}
