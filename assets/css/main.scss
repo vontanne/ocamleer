@@ -9,6 +9,11 @@ $masthead-link-color-hover: $primary-color;
 $sans-serif: "Noto Sans", "Noto Sans Armenian", sans-serif;
 $monospace: "Noto Sans Mono", "Noto Sans Armenian", monospace;
 
+$doc-font-size: 106.25%;
+$doc-font-size-medium: $doc-font-size;
+$doc-font-size-large: $doc-font-size;
+$doc-font-size-x-large: $doc-font-size;
+
 $base00: #1e1e1e;
 $base01: #1d1c19;
 $base02: #282727;
@@ -44,6 +49,7 @@ $content-max-width: 42rem;
   max-width: $content-max-width;
   margin-inline: auto;
   padding-inline: 0;
+  overflow-wrap: break-word;
 }
 
 .page {
@@ -70,6 +76,10 @@ $content-max-width: 42rem;
   width: 100%;
 }
 
+.search-content__form {
+  padding-inline: 0;
+}
+
 .masthead {
   border-bottom: 0;
 }
@@ -92,6 +102,18 @@ $content-max-width: 42rem;
   }
 }
 
+.search__toggle:hover {
+  color: $text-color;
+}
+
+.greedy-nav__toggle:hover .navicon {
+  &,
+  &::before,
+  &::after {
+    background: $text-color;
+  }
+}
+
 hr {
   border-top-color: $primary-color;
 }
@@ -102,6 +124,10 @@ thead {
 
 .publication .page__content > h1:first-child {
   display: none;
+}
+
+.page__title {
+  line-height: 1.2;
 }
 
 .publication .page__title a {
@@ -141,9 +167,30 @@ thead {
     border-bottom: none;
   }
 
+  > div > h2:first-child {
+    margin-top: 2em;
+  }
+
+  :not(pre) > code {
+    font-size: 0.875em;
+
+    &::before,
+    &::after {
+      content: none;
+    }
+  }
+
+  table {
+    font-size: 0.875em;
+  }
+
   .header-link:focus-visible {
     opacity: 1;
   }
+}
+
+div.highlighter-rouge {
+  font-size: 0.875em;
 }
 
 pre.highlight .clipboard-copy-button {
@@ -152,6 +199,12 @@ pre.highlight .clipboard-copy-button {
   &:hover,
   &:focus-visible {
     color: $primary-color;
+  }
+
+  &:focus-visible {
+    opacity: 1;
+    outline: 5px auto $primary-color;
+    outline-offset: 2px;
   }
 
   @media (hover: none) {
@@ -173,6 +226,24 @@ pre.highlight .clipboard-copy-button {
 .taxonomy__index a:hover,
 .taxonomy__index a:hover .taxonomy__count {
   color: $primary-color;
+}
+
+.back-to-top {
+  font-size: 0.75em;
+
+  &,
+  &:visited {
+    color: $primary-color;
+  }
+
+  &:hover {
+    color: $text-color;
+  }
+}
+
+.list__item .page__meta,
+.grid__item .page__meta {
+  font-size: 0.75em;
 }
 
 .page__meta .page__taxonomy-item {
@@ -250,6 +321,10 @@ pre.highlight .clipboard-copy-button {
     margin-inline-end: -0.4rem;
   }
 
+  li {
+    margin-bottom: 0;
+  }
+
   a {
     display: block;
     padding: 0.4rem;
@@ -287,5 +362,21 @@ pre.highlight .clipboard-copy-button {
 
   &.disabled {
     color: rgba($text-color, 0.5);
+  }
+}
+
+.screen-reader-shortcut {
+  &,
+  &:visited {
+    color: $text-color;
+  }
+
+  &:hover {
+    color: $primary-color;
+  }
+
+  &:focus {
+    padding: 0.75em 1.25em !important;
+    background: $background-color;
   }
 }
