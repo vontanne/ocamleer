@@ -1,0 +1,44 @@
+title: OCamleer
+description: "An Armenian-language OCaml tutorial, covering core concepts, history, and interesting aspects of the language"
+url: "https://vontanne.github.io"
+baseurl: "/ocamleer"
+locale: "hy-AM"
+
+author:
+  name: "Hovhannes Hovhannisyan"
+
+twitter:
+  username: "vontanne"
+
+social:
+  name: "Hovhannes Hovhannisyan"
+  links:
+    - "https://github.com/vontanne"
+    - "https://x.com/vontanne"
+
+theme: minimal-mistakes-jekyll
+
+atom_feed:
+  hide: true
+
+readme_index:
+  remove_originals: true
+
+exclude:
+  - compose.yaml
+  - LICENSE
+
+sass:
+  style: compressed
+  quiet_deps: true
+  silence_deprecations: ["import"]
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+  - scope:
+      path: "README.md"
+    values:
+      excerpt: "Հայերեն ուղեցույց՝ OCaml ծրագրավորման լեզվի հիմունքների, դրա պատմության և ֆունկցիոնալ ծրագրավորման հայեցակարգի մասին։"
