@@ -1,0 +1,23 @@
+services:
+  preview:
+    image: ruby:4.0
+    network_mode: host
+    working_dir: /site
+    environment:
+      BUNDLE_PATH: /bundle
+      BUNDLE_FROZEN: "true"
+      LANG: C.UTF-8
+    volumes:
+      - .:/site:ro
+      - gems:/bundle
+    init: true
+    command:
+      - bash
+      - -c
+      - |
+        bundle install --quiet
+        exec bundle exec jekyll serve --host localhost --port 4000 \
+          --destination /tmp/site --disable-disk-cache
+
+volumes:
+  gems:
