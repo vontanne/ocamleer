@@ -12,6 +12,15 @@
 
 **OCamleer** is an Armenian-language tutorial on the OCaml programming language and its ecosystem. It is intended for students and developers who want to understand the ideas behind functional programming.
 
-The tutorial covers OCaml’s history, its areas of application, the core concepts of the language, and its development tools. Its aim is to explain the fundamental ideas behind OCaml clearly and concisely and to help readers master them through practical examples
+The tutorial covers OCaml’s history, its areas of application, the core concepts of the language, and its development tools. Its aim is to explain the fundamental ideas behind OCaml clearly and concisely and to help readers master them through practical examples.
 
 </div>
+
+## Բովանդակություն
+
+<details open markdown="1">
+<summary><strong>Ներածություն</strong></summary>
+
+1. [**OCaml․ մաթեմատիկայից մինչև ֆինանսական շուկաներ**](./_posts/2026-12-25-ocaml-from-mathematics-to-financial-markets.md)
+
+</details>

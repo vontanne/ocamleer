@@ -3,6 +3,7 @@ description: "An Armenian-language OCaml tutorial, covering core concepts, histo
 url: "https://vontanne.github.io"
 baseurl: "/ocamleer"
 locale: "hy-AM"
+timezone: "Asia/Yerevan"
 
 author:
   name: "Hovhannes Hovhannisyan"
@@ -18,7 +19,14 @@ social:
 
 theme: minimal-mistakes-jekyll
 
+permalink: /posts/:title/
+
 search: true
+search_full_content: true
+
+tag_archive:
+  type: liquid
+  path: /tags/
 
 atom_feed:
   hide: true
