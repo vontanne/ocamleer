@@ -1,0 +1,5 @@
+main:
+  - title: "Հոդվածներ"
+    url: /posts/
+  - title: "Թեմաներ"
+    url: /tags/
