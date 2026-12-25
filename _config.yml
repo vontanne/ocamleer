@@ -18,11 +18,16 @@ social:
 
 theme: minimal-mistakes-jekyll
 
+search: true
+
 atom_feed:
   hide: true
 
 readme_index:
   remove_originals: true
+
+include:
+  - _pages
 
 exclude:
   - compose.yaml
