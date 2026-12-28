@@ -22,5 +22,6 @@ The tutorial covers OCaml’s history, its areas of application, the core concep
 <summary><strong>Ներածություն</strong></summary>
 
 1. [**OCaml․ մաթեմատիկայից մինչև ֆինանսական շուկաներ**](./_posts/2026-12-25-ocaml-from-mathematics-to-financial-markets.md)
+2. [**OCaml-ի և անհրաժեշտ գործիքների տեղադրումն ու կարգավորումը**](./_posts/2026-12-28-ocaml-installation-and-setup.md)
 
 </details>
