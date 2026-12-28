@@ -1,0 +1,343 @@
+---
+---
+
+@charset "utf-8";
+
+$primary-color: #ee7421;
+$link-color: $primary-color;
+$link-color-hover: #eaeaea;
+$link-color-visited: $primary-color;
+$masthead-link-color-hover: $primary-color;
+
+$sans-serif: "Noto Sans", "Noto Sans Armenian", sans-serif;
+$monospace: "Noto Sans Mono", "Noto Sans Armenian", monospace;
+
+$doc-font-size: 106.25%;
+$doc-font-size-medium: $doc-font-size;
+$doc-font-size-large: $doc-font-size;
+$doc-font-size-x-large: $doc-font-size;
+
+$base00: #1e1e1e;
+$base04: #818981;
+$base05: #c5c9c5;
+$base08: #c4b28a;
+$base09: #a292a3;
+$base0a: #8ea4a2;
+$base0b: #8a9a7b;
+$base0c: #c4746e;
+$base0d: #8ba4b0;
+$base0e: #8992a7;
+$code-background-color: transparent;
+
+$content-max-width: 42rem;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+:root {
+  color-scheme: dark;
+}
+
+.page,
+.archive,
+.page__related {
+  float: none;
+  width: 100%;
+  max-width: $content-max-width;
+  margin-inline: auto;
+  padding-inline: 0;
+  overflow-wrap: break-word;
+}
+
+.page {
+  display: flow-root;
+}
+
+.page__related {
+  border-top-color: $primary-color;
+
+  .grid__item {
+    float: none;
+    width: 100%;
+    margin-inline: 0;
+  }
+}
+
+.masthead__inner-wrap,
+.search-content__inner-wrap {
+  max-width: calc($content-max-width + 2em);
+}
+
+.masthead {
+  border-bottom: 0;
+}
+
+.greedy-nav {
+  .site-title {
+    color: $primary-color;
+
+    &:hover {
+      color: $text-color;
+    }
+  }
+
+  .visible-links a::before {
+    display: none;
+  }
+}
+
+.search__toggle:hover {
+  color: $text-color;
+}
+
+.greedy-nav__toggle:hover .navicon {
+  &,
+  &::before,
+  &::after {
+    background: $text-color;
+  }
+}
+
+.search-content {
+  .archive__item {
+    width: 100%;
+  }
+
+  &__form {
+    padding-inline: 0;
+  }
+}
+
+.page__title {
+  line-height: 1.2;
+}
+
+.publication {
+  .page__title a {
+    color: $primary-color;
+  }
+
+  .page__content > h1 {
+    display: none;
+  }
+}
+
+.archive__item-title a {
+  color: $primary-color;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    color: $text-color;
+  }
+}
+
+.page__content {
+  li::marker {
+    color: $primary-color;
+  }
+
+  a {
+    color: $text-color;
+    text-decoration-color: rgba($text-color, 0.5);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+
+    &:hover,
+    &:focus-visible {
+      color: $primary-color;
+      text-decoration-color: $primary-color;
+    }
+  }
+
+  h2 {
+    border-bottom: 0;
+  }
+
+  > div > h2:first-child {
+    margin-top: 2em;
+  }
+
+  :not(pre) > code {
+    font-size: 0.875em;
+
+    &::before,
+    &::after {
+      content: none;
+    }
+  }
+
+  table {
+    font-size: 0.875em;
+  }
+
+  .header-link:focus-visible {
+    opacity: 1;
+  }
+}
+
+hr {
+  border-top-color: $primary-color;
+}
+
+thead {
+  background-color: transparent;
+}
+
+div.highlighter-rouge {
+  font-size: 0.875em;
+}
+
+pre.highlight .clipboard-copy-button {
+  color: $text-color;
+
+  &:hover,
+  &:focus-visible {
+    color: $primary-color;
+  }
+
+  &:focus-visible {
+    opacity: 1;
+    outline: 5px auto $primary-color;
+    outline-offset: 2px;
+  }
+
+  @media (hover: none) {
+    opacity: 0.8;
+  }
+}
+
+.home .page__content {
+  summary {
+    padding-block: 0.6em;
+    cursor: pointer;
+  }
+
+  li::marker {
+    color: $text-color;
+  }
+
+  a,
+  a:hover {
+    text-decoration: none;
+  }
+}
+
+.taxonomy__index a:hover,
+.taxonomy__index a:hover .taxonomy__count {
+  color: $primary-color;
+}
+
+.back-to-top {
+  color: $primary-color;
+  font-size: 0.75em;
+}
+
+.list__item .page__meta,
+.grid__item .page__meta {
+  font-size: 0.75em;
+}
+
+a.page__taxonomy-item {
+  color: $primary-color;
+}
+
+.pagination--pager {
+  border-color: $primary-color;
+
+  &,
+  &:visited {
+    color: $text-color;
+  }
+
+  &:hover {
+    color: $primary-color;
+    background-color: transparent;
+  }
+}
+
+.screen-reader-shortcut {
+  &,
+  &:visited {
+    color: $text-color;
+  }
+
+  &:hover {
+    color: $primary-color;
+  }
+
+  &:focus {
+    padding: 0.75em 1.25em !important;
+    background: $background-color;
+  }
+}
+
+.sidebar__right {
+  display: none;
+
+  @include breakpoint($x-large) {
+    display: block;
+
+    &.sticky {
+      width: 14.5rem;
+      margin-inline-end: -16rem;
+      padding-inline-start: 0;
+    }
+  }
+}
+
+.toc {
+  padding-inline-start: 1.5rem;
+  background: none;
+  border: 0;
+  border-inline-start: 1px solid $border-color;
+  border-radius: 0;
+  box-shadow: none;
+
+  .nav__title {
+    padding: 0 0 0.75rem;
+    color: $text-color;
+    background: none;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+
+    i {
+      display: none;
+    }
+  }
+
+  .toc__menu {
+    scrollbar-width: none;
+
+    ul ul {
+      padding-inline-start: 0.8rem;
+    }
+
+    a {
+      padding: 0 0 0.5rem;
+      border: 0;
+      color: #a3a6ab;
+      background: none;
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+
+    > li > a {
+      display: none;
+    }
+
+    a:hover,
+    .active > a {
+      color: $text-color;
+      text-decoration: none;
+    }
+  }
+}
+
+@media print {
+  .page * {
+    color: #000 !important;
+  }
+}

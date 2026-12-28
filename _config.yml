@@ -19,11 +19,13 @@ social:
     - "https://x.com/vontanne"
 
 theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "dark"
 
 permalink: /posts/:title/
 
 search: true
 search_full_content: true
+enable_copy_code_button: true
 
 tag_archive:
   type: liquid
@@ -53,6 +55,22 @@ defaults:
     values:
       layout: single
   - scope:
+      path: ""
+      type: posts
+    values:
+      classes: publication
+      share: true
+      related: true
+      read_time: true
+      show_date: true
+      toc: true
+      toc_sticky: true
+      toc_label: "Այս էջում"
+  - scope:
       path: "README.md"
     values:
+      classes: home
+      toc: true
+      toc_sticky: true
+      toc_label: "Այս էջում"
       excerpt: "Հայերեն ուղեցույց՝ OCaml ծրագրավորման լեզվի հիմունքների, դրա պատմության և ֆունկցիոնալ ծրագրավորման հայեցակարգի մասին։"
