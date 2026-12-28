@@ -2,9 +2,12 @@ title: OCamleer
 description: "An Armenian-language OCaml tutorial, covering core concepts, history, and interesting aspects of the language"
 url: "https://vontanne.github.io"
 baseurl: "/ocamleer"
+repository: "vontanne/ocamleer"
 copyright_url: "https://vontanne.github.io/ocamleer/"
 locale: "hy-AM"
 timezone: "Asia/Yerevan"
+logo: "/assets/images/favicon.svg"
+og_image_alt: "OCamleer"
 
 author:
   name: "Hovhannes Hovhannisyan"
@@ -31,6 +34,16 @@ tag_archive:
   type: liquid
   path: /tags/
 
+footer:
+  since: "2026"
+  links:
+    - label: "GitHub"
+      icon: "brand-github"
+      url: "https://github.com/vontanne"
+    - label: "X"
+      icon: "brand-x"
+      url: "https://x.com/vontanne"
+
 atom_feed:
   hide: true
 
@@ -54,6 +67,8 @@ defaults:
       path: ""
     values:
       layout: single
+      header:
+        og_image: /assets/images/og-image.png
   - scope:
       path: ""
       type: posts

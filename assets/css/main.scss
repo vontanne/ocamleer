@@ -64,6 +64,7 @@ $content-max-width: 42rem;
 }
 
 .masthead__inner-wrap,
+.page__footer footer,
 .search-content__inner-wrap {
   max-width: calc($content-max-width + 2em);
 }
@@ -240,6 +241,96 @@ pre.highlight .clipboard-copy-button {
 
 a.page__taxonomy-item {
   color: $primary-color;
+}
+
+.page__footer {
+  border-top: 1px solid $primary-color;
+  color: $text-color;
+  background-color: $background-color;
+}
+
+.page__footer footer {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 0.75em;
+  margin-top: 0;
+  padding-block: 1.5em;
+
+  @include breakpoint($small) {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1.5em;
+    padding-block: 1em;
+  }
+
+  &::after {
+    display: none;
+  }
+}
+
+.page__footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.875rem;
+
+  @include breakpoint($small) {
+    flex-direction: row;
+    gap: 0.6em;
+  }
+
+  a {
+    &:hover,
+    &:focus-visible {
+      color: $primary-color;
+      text-decoration: none;
+    }
+  }
+}
+
+.page__footer-separator {
+  display: none;
+
+  @include breakpoint($small) {
+    display: inline;
+  }
+}
+
+.page__footer-social {
+  display: flex;
+  gap: 0.25em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include breakpoint($small) {
+    margin-inline-end: -0.4rem;
+  }
+
+  li {
+    margin-bottom: 0;
+  }
+
+  a {
+    display: block;
+    padding: 0.4rem;
+    opacity: 0.9;
+
+    &:hover,
+    &:focus-visible {
+      color: $primary-color;
+      opacity: 1;
+      transform: rotate(6deg);
+      text-decoration: none;
+    }
+  }
+
+  .social-icon {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
 }
 
 .pagination--pager {
