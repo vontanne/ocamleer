@@ -87,15 +87,23 @@ $content-max-width: 42rem;
   }
 }
 
-.search__toggle:hover {
-  color: $text-color;
+.search__toggle {
+  margin-inline-end: 0;
+
+  &:hover {
+    color: $text-color;
+  }
 }
 
-.greedy-nav__toggle:hover .navicon {
-  &,
-  &::before,
-  &::after {
-    background: $text-color;
+.greedy-nav__toggle {
+  margin-inline-start: 1rem;
+
+  &:hover .navicon {
+    &,
+    &::before,
+    &::after {
+      background: $text-color;
+    }
   }
 }
 

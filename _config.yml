@@ -85,7 +85,4 @@ defaults:
       path: "README.md"
     values:
       classes: home
-      toc: true
-      toc_sticky: true
-      toc_label: "Այս էջում"
       excerpt: "Հայերեն ուղեցույց՝ OCaml ծրագրավորման լեզվի հիմունքների, դրա պատմության և ֆունկցիոնալ ծրագրավորման հայեցակարգի մասին։"

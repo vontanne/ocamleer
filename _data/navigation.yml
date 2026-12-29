@@ -3,3 +3,5 @@ main:
     url: /posts/
   - title: "Թեմաներ"
     url: /tags/
+  - title: "Ուղեցույցի մասին"
+    url: /about/
