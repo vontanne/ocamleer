@@ -57,6 +57,12 @@ exclude:
   - compose.yaml
   - LICENSE
 
+strict_front_matter: true
+
+liquid:
+  error_mode: strict
+  strict_filters: true
+
 sass:
   style: compressed
   quiet_deps: true
@@ -74,6 +80,7 @@ defaults:
       type: posts
     values:
       classes: publication
+      render_with_liquid: false
       share: true
       related: true
       read_time: true

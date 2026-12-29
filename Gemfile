@@ -11,3 +11,7 @@ group :jekyll_plugins do
   gem "jekyll-relative-links", "0.9.2"
   gem "jekyll-sitemap", "1.4.0"
 end
+
+group :test do
+  gem "html-proofer", "5.2.3"
+end

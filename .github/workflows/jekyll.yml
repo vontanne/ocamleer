@@ -21,8 +21,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Check article titles
+        run: |
+          shopt -s nullglob
+          for article in _posts/*.md; do
+            if ! grep -q '^title: "\?[^" ]' "$article"; then
+              echo "::error file=$article::The article has no title"
+              failed=true
+            fi
+          done
+          [ -z "$failed" ]
+
       - name: Setup Ruby
-        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           ruby-version: "4.0"
           bundler-cache: true
@@ -31,10 +42,22 @@ jobs:
         id: pages
         uses: actions/configure-pages@v6
 
+      - name: Check for Jekyll problems
+        run: bundle exec jekyll doctor
+
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+
+      - name: Check the built site
+        run: >
+          bundle exec htmlproofer ./_site
+          --checks Links,Images,Scripts,Favicon,OpenGraph
+          --disable-external
+          --no-allow-hash-href
+          --no-ignore-empty-alt
+          --swap-urls '^(https.//${{ steps.pages.outputs.host }})?${{ steps.pages.outputs.base_path }}/:/'
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
