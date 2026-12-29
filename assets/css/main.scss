@@ -427,6 +427,24 @@ a.page__taxonomy-item {
   }
 }
 
+.not-found .page__content {
+  text-align: center;
+  text-wrap: balance;
+
+  .header-link {
+    display: none;
+  }
+
+  .btn {
+    border: 1px solid $primary-color;
+    font-size: 1rem;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+}
+
 @media print {
   .page * {
     color: #000 !important;
