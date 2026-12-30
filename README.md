@@ -2,7 +2,7 @@
 
 # OCamleer
 
-**OCamleer**-ը հայերեն ուղեցույց է՝ նվիրված OCaml ծրագրավորման լեզվին և ֆունկցիոնալ ծրագրավորմանը։
+**OCamleer**-ը հայերեն ուղեցույց է OCaml ծրագրավորման լեզվի և ֆունկցիոնալ ծրագրավորման մասին։
 
 ## Բովանդակություն
 
@@ -15,8 +15,9 @@
 </details>
 
 <details open markdown="1">
-<summary><strong>Լեզվի հիմունքներ</strong></summary>
+<summary><strong>OCaml-ի հիմունքները</strong></summary>
 
 1. [**Արտահայտություններ, արժեքներ և տիպեր**](./_posts/2026-12-29-ocaml-expressions-values-and-types.md)
+2. [**Փոփոխականներ առանց վերագրման**](./_posts/2026-12-30-ocaml-variable-binding.md)
 
 </details>

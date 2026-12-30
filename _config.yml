@@ -57,6 +57,9 @@ exclude:
   - compose.yaml
   - LICENSE
 
+relative_links:
+  collections: true
+
 strict_front_matter: true
 
 liquid:
@@ -92,4 +95,4 @@ defaults:
       path: "README.md"
     values:
       classes: home
-      excerpt: "Հայերեն ուղեցույց՝ OCaml ծրագրավորման լեզվի հիմունքների, դրա պատմության և ֆունկցիոնալ ծրագրավորման հայեցակարգի մասին։"
+      excerpt: "OCamleer-ը հայերեն ուղեցույց է OCaml ծրագրավորման լեզվի և ֆունկցիոնալ ծրագրավորման մասին։"
