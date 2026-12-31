@@ -282,6 +282,7 @@ a.page__taxonomy-item {
   flex-direction: column;
   align-items: center;
   font-size: 0.875rem;
+  font-weight: 700;
 
   @include breakpoint($small) {
     flex-direction: row;
