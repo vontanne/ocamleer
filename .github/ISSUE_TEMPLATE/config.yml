@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/vontanne/ocamleer/discussions
+    about: Ask a question about OCaml or an article, or suggest a new topic.
