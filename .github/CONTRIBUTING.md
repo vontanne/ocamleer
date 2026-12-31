@@ -1,6 +1,6 @@
 # Contributing to OCamleer
 
-Thank you for helping to improve OCamleer. Only corrections to articles and fixes to the site are accepted. Please write issues and pull requests in English or Armenian.
+Thank you for helping to improve OCamleer. Only corrections to articles and fixes to the site are accepted. For questions and ideas, use [Discussions](https://github.com/vontanne/ocamleer/discussions). Please write issues and pull requests in English or Armenian.
 
 Everyone who takes part agrees to follow the [Code of Conduct](https://github.com/vontanne/ocamleer/blob/main/.github/CODE_OF_CONDUCT.md).
 
