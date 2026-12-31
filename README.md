@@ -19,5 +19,6 @@
 
 1. [**Արտահայտություններ, արժեքներ և տիպեր**](./_posts/2026-12-29-ocaml-expressions-values-and-types.md)
 2. [**Փոփոխականներ առանց վերագրման**](./_posts/2026-12-30-ocaml-variable-binding.md)
+3. [**Ծանոթություն ֆունկցիաներին**](./_posts/2026-12-31-ocaml-introduction-to-functions.md)
 
 </details>
