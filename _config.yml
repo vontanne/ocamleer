@@ -40,6 +40,9 @@ tag_archive:
 footer:
   since: "2026"
   links:
+    - label: "Քննարկումներ"
+      icon: "message-question"
+      url: "https://github.com/vontanne/ocamleer/discussions"
     - label: "GitHub"
       icon: "brand-github"
       url: "https://github.com/vontanne"
